@@ -1,0 +1,3 @@
+<?
+$sSectionName="ai_support";
+?>
